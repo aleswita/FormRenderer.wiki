@@ -59,23 +59,3 @@ $form->addText('text1', 'Label:')
 $form->addText('text2', 'Label:')
 	->addOption('right-addon', ['addon', 'text']);
 ```
-- **Link Control** for forms, it's a form component, that can input link to your form as a button, look at the example:
-```php
-/**
- * @return Nette\Application\UI\Form
- */
-public function create(): Nette\Application\UI\Form
-{
-	$form = $this->factory->create();
-
-	...
-
-	$form->addComponent(new AlesWita\FormRenderer\Controls\Link('Cancel'), 'cancel');
-
-	$form['cancel']->getControlPrototype()
-		->addClass('ajax')
-		->setHref($this->link('cancel!'));
-
-	return $form;
-}
-```
