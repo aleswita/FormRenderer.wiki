@@ -54,8 +54,8 @@ final class MyForm extends Nette\Application\UI\Control
 - **input addons** (left, right, both or multiple addons)
 ```php
 $form->addText('text1', 'Label:')
-	->addOption('left-addon', 'addon text');
+	->setOption('left-addon', 'addon text');
 
 $form->addText('text2', 'Label:')
-	->addOption('right-addon', ['addon', 'text']);
+	->setOption('right-addon', ['addon', 'text']);
 ```
